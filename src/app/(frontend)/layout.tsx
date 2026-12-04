@@ -40,6 +40,7 @@ export default async function RootLayout({ children }: { children: React.ReactNo
         <InitTheme />
         <InitPalette />
         <InitAccessibility />
+        <GoogleAnalytics />
         <link href="/favicon.svg" rel="icon" type="image/svg+xml" />
       </head>
       <body>
@@ -62,7 +63,6 @@ export default async function RootLayout({ children }: { children: React.ReactNo
           </div>
           <AccessibilityWidget />
         </Providers>
-        <GoogleAnalytics />
       </body>
     </html>
   )
