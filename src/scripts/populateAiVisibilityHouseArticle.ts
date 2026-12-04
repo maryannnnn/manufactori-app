@@ -285,10 +285,13 @@ const main = async () => {
     return { id: Number(saved.id), filename: file.name }
   }
 
+  const primaryCategoryId = blogIds.get('ai-visibility')
+  if (!primaryCategoryId) throw new Error('Missing blog category ai-visibility')
+
   const hero = await upload(article.image, article.imageAlt)
   const table = await upload(article.tableImage, article.tableAlt)
   const tableSrc = `/media/${table.filename}`
-  const figure = `<figure class="rich-image rich-image--center" data-align="center" data-width="100" data-media-id="${table.id}" data-full-src="${tableSrc}" style="width: 100%; max-width: 100%;"><img src="${tableSrc}" alt="${escapeHtml(article.tableAlt)}" /><figcaption class="rich-image__caption">An original table of the factors discussed in this article. It is not a copy of a publisher chart.</figcaption></figure>`
+  const figure = `<figure class="rich-image rich-image--center" data-align="center" data-width="100" data-media-id="${table.id}" data-full-src="${tableSrc}" style="width: 100%; max-width: 100%;"><img src="${tableSrc}" alt="${escapeHtml(article.tableAlt)}" /><figcaption class="rich-image__caption">Source: Search Engine Land.</figcaption></figure>`
 
   const data = {
     title: article.title,
@@ -298,7 +301,7 @@ const main = async () => {
     _status: 'published' as const,
     publishedAt: `${article.publishedAt}T09:00:00.000Z`,
     authors: [1],
-    primary_category: blogIds.get('ai-visibility'),
+    primary_category: primaryCategoryId,
     categories: article.blogCategorySlugs.map((slug) => {
       const id = blogIds.get(slug)
       if (!id) throw new Error(`Missing blog category ${slug}`)

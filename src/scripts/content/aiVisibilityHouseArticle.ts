@@ -12,9 +12,9 @@ export const AI_VISIBILITY_ARTICLE = {
   image: 'ai-visibility-search-house.jpg',
   imageAlt:
     'A quiet desk with a laptop, a notebook and daylight from a window, used as the article image for AI visibility and the search market.',
-  tableImage: 'ai-visibility-factors-table.jpg',
+  tableImage: 'periodic-table-of-seo-ranking-factors.jpg',
   tableAlt:
-    'A table of visibility factors in four groups: content, trust, links and technical structure.',
+    'The Periodic Table of SEO Ranking Factors, condensed version, showing on-page, off-page, violation and blocking factors.',
   blogCategorySlugs: ['ai-visibility', 'ai-search', 'seo'],
   siteCategorySlugs: ['ai-visibility'],
   sections: [
@@ -31,7 +31,7 @@ export const AI_VISIBILITY_ARTICLE = {
     {
       heading: 'The working model was already there',
       html: `<p>By the early 2020s, search work had already left the narrow box of keywords and links. A fuller system was in place, and the profession had built it over years.</p>
-<p>Google's rater guidelines spoke about E-A-T: expertise, authoritativeness and trust. Late in 2022, experience was added, and the formula became E-E-A-T. In the trade, a periodic table of SEO factors became a familiar picture. Dozens of cells laid out content quality, the technical base, the link profile, user signals and site structure. The drawing below is an original table of that same idea. It is not a copy of any publisher's chart.</p>
+<p>Google's rater guidelines spoke about E-A-T: expertise, authoritativeness and trust. Late in 2022, experience was added, and the formula became E-E-A-T. In the trade, a periodic table of SEO factors became a familiar picture. Dozens of cells laid out content quality, the technical base, the link profile, user signals and site structure.</p>
 __FACTORS_FIGURE__
 <p>What was judged in practice was concrete.</p>
 <ul>
